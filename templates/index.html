@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Video Page</title>
+    <script src="/static/js/playerjs.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <h2>My Awesome Video</h2>
+
+    <div id="player" style="width:640px; height:360px;"></div>
+
+    <script type="text/javascript">
+        var player = new Playerjs({
+            id: "player",
+            file: "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4" // این یک ویدیوی نمونه است
+        });
+    </script>
+
+</body>
+</html>
